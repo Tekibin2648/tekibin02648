@@ -1,0 +1,8 @@
+{
+  "name": "TEKIBIN.COM - Pakistan's Rate & Shopping Portal",
+  "description": "Live Gold, Silver, Currency, Metal & Construction Rates Portal for Pakistan with interactive calculators, live content editor, and Astra + Free Elementor export kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
